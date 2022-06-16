@@ -7,7 +7,7 @@ Welcome to the trainee-program-first wiki!
 ## Css conventions:
 ### Classes
  * Start the name with the area of responsibility (e.g. **hero**-_container_ or **footer**_-container_).
-* If an element simply holds other elements call "container", as in the example above.
+* If an element simply holds other elements call it "container", as in the example above.
 * Always check that your class name is unique, simple **ctrl f** will work 🙂
 ### Basic styles
 * Before changing basic styles, discuss it with others.
